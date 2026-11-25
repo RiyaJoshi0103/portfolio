@@ -874,11 +874,47 @@
     .cert h3 { font-family: var(--font-body); font-size: 1.05rem; font-weight: 600; letter-spacing: 0; line-height: 1.4; flex: 1; }
 
     /* ---------- WRITING ---------- */
+    [hidden], .card[hidden], .article[hidden] { display: none !important; }
+
     .writing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .writing-subtitle { font-size: 0.95rem; color: var(--faint); margin-top: 0.35rem; }
+    .writing-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .writing-counter {
+      font-size: 0.9rem;
+      color: var(--faint);
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 0.85rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+    }
+    .writing-counter .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      display: inline-block;
+      box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+      animation: pulseDot 2s infinite ease-in-out;
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.85); }
+    }
 
     .article { padding: 0; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s; }
     .article:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
-    .article-cover { position: relative; aspect-ratio: 2 / 1; overflow: hidden; background: var(--accent-soft); border-bottom: 1px solid var(--border); }
+    .article-cover { position: relative; aspect-ratio: 2 / 1; overflow: hidden; background: linear-gradient(135deg, var(--accent-soft), rgba(79, 70, 229, 0.1)); border-bottom: 1px solid var(--border); }
     .article-cover img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; transition: transform 0.4s ease; }
     .article:hover .article-cover img { transform: scale(1.04); }
     .article-tag { position: absolute; top: 0.7rem; left: 0.7rem; padding: 0.25rem 0.6rem; border-radius: 999px; background: var(--surface); color: var(--accent); font-size: 0.75rem; font-weight: 600; box-shadow: var(--shadow); }
@@ -894,6 +930,157 @@
     .article-cover.book-cover { display: flex; justify-content: center; align-items: center; gap: 0.9rem; padding: 0.9rem; background: linear-gradient(135deg, var(--accent-soft), rgba(245, 158, 11, 0.12)); }
     .article-cover.book-cover img { width: auto; height: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; box-shadow: var(--shadow); }
     .article:hover .article-cover.book-cover img { transform: translateY(-3px); }
+
+    /* ---------- BOOK / PUBLICATION ---------- */
+    .book-spotlight {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 2.5rem;
+      padding: 2.25rem 2.5rem;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg, 18px);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .book-spotlight:hover {
+      box-shadow: var(--shadow-hover);
+    }
+    .book-visuals {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1.75rem 1rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius, 14px);
+    }
+    .book-img-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+    .book-main-img {
+      width: 135px;
+      height: auto;
+      aspect-ratio: 3 / 4.2;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+      transform: rotate(-3deg);
+      transition: transform 0.3s ease;
+    }
+    .book-author-img {
+      width: 120px;
+      height: auto;
+      aspect-ratio: 3 / 4.2;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+      transform: rotate(3deg);
+      transition: transform 0.3s ease;
+    }
+    .book-spotlight:hover .book-main-img { transform: rotate(-1deg) scale(1.03); }
+    .book-spotlight:hover .book-author-img { transform: rotate(1deg) scale(1.03); }
+    .book-badge {
+      position: absolute;
+      top: 0.85rem;
+      left: 0.85rem;
+      background: var(--surface);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .book-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.95rem;
+    }
+    .book-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .book-tag {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(79, 70, 229, 0.18);
+    }
+    .book-date {
+      font-size: 0.88rem;
+      color: var(--faint);
+      font-weight: 500;
+    }
+    .book-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      color: var(--text);
+    }
+    .book-desc {
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+    .book-highlights {
+      display: flex;
+      gap: 2rem;
+      padding: 0.9rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .book-stat {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+    .stat-num {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .stat-lbl {
+      font-size: 0.8rem;
+      color: var(--faint);
+    }
+    .book-actions {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      margin-top: 0.25rem;
+    }
+    .book-note {
+      font-size: 0.88rem;
+      color: var(--faint);
+    }
+    @media (max-width: 880px) {
+      .book-spotlight {
+        grid-template-columns: 1fr;
+        padding: 1.75rem;
+        gap: 1.5rem;
+      }
+      .book-visuals {
+        padding: 1.75rem 1rem;
+      }
+    }
 
     /* ---------- ACHIEVEMENTS ---------- */
     .ach { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem; }
@@ -1560,6 +1747,7 @@
       <li><a href="#skills">Skills</a></li>
       <li><a href="#credentials">Credentials</a></li>
       <li><a href="#writing">Writing</a></li>
+      <li><a href="#book">Book</a></li>
     </ul>
 
     <div class="nav-actions">
@@ -1584,6 +1772,7 @@
     <li><a href="#skills">Skills</a></li>
     <li><a href="#credentials">Credentials</a></li>
     <li><a href="#writing">Writing</a></li>
+    <li><a href="#book">Book</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 
@@ -1949,7 +2138,7 @@
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-globe"/></svg> Frontend</h3>
             <div class="chips">
-              <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">React Native</span><span class="chip">JavaScript (ES6+)</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Responsive UI</span>
+              <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">React Native</span><span class="chip">Google Stitch</span><span class="chip">Google AI Studio</span><span class="chip">JavaScript (ES6+)</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Responsive UI</span>
             </div>
           </div>
           <div class="card skill-card reveal">
@@ -1967,7 +2156,7 @@
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-cpu"/></svg> AI &amp; ML</h3>
             <div class="chips">
-              <span class="chip">Ollama</span><span class="chip">Groq</span><span class="chip">Llama 3.1</span><span class="chip">Qwen</span><span class="chip">RAG</span><span class="chip">Whisper</span><span class="chip">DeepFilterNet</span><span class="chip">FFmpeg</span><span class="chip">Vertex AI</span><span class="chip">TensorFlow</span><span class="chip">scikit-learn</span><span class="chip">Prompt engineering</span>
+              <span class="chip">Claude (Skills &amp; Artifacts)</span><span class="chip">ElevenLabs (Voice Agents)</span><span class="chip">NotebookLM</span><span class="chip">Julius AI (Data Insights)</span><span class="chip">Ollama</span><span class="chip">Groq</span><span class="chip">Llama 3.1</span><span class="chip">Qwen</span><span class="chip">RAG</span><span class="chip">Whisper</span><span class="chip">DeepFilterNet</span><span class="chip">Prompt Engineering</span><span class="chip">AI Agent Workflows</span>
             </div>
           </div>
           <div class="card skill-card reveal">
@@ -1979,7 +2168,7 @@
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-cloud"/></svg> DevOps &amp; Cloud</h3>
             <div class="chips">
-              <span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">AWS EC2</span><span class="chip">ArgoCD</span><span class="chip">Git</span><span class="chip">Linux</span><span class="chip">WSL</span><span class="chip">NSSM</span><span class="chip">PyInstaller</span>
+              <span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">AWS EC2</span><span class="chip">ArgoCD</span><span class="chip">Git</span><span class="chip">Linux</span><span class="chip">WSL</span><span class="chip">NSSM</span><span class="chip">PyInstaller</span><span class="chip">Wispr Flow</span><span class="chip">AI Workflow Automation</span>
             </div>
           </div>
         </div>
@@ -1995,6 +2184,16 @@
         </div>
 
         <div class="certs" id="certGrid">
+          <article class="card cert reveal">
+            <a class="cert-thumb doc" href="images/be10x-certificate.png" target="_blank" rel="noopener" aria-label="Open be10X AI Tools &amp; Claude Workshop certificate image">
+              <img src="images/be10x-certificate.png" alt="be10X AI Tools &amp; Claude Workshop certificate" loading="lazy">
+            </a>
+            <div class="cert-body">
+              <div class="cert-meta"><div class="issuer"><span class="dot" style="background:#000000"></span>be10X · Verified</div><span class="cert-date">Nov 2026</span></div>
+              <h3>AI Tools &amp; Claude Workshop</h3>
+              <a class="link-arrow" href="be10x-ai-tools-certificate.pdf" target="_blank" rel="noopener">View PDF <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
           <article class="card cert reveal">
             <a class="cert-thumb doc" href="images/certs/aws-social-impact.jpg" target="_blank" rel="noopener" aria-label="Open AI on AWS: Tech Talk for Social Impact certificate image">
               <img src="images/certs/aws-social-impact.jpg" alt="AI on AWS: Tech Talk for Social Impact certificate" loading="lazy">
@@ -2067,10 +2266,34 @@
         <div class="section-head reveal">
           <p class="kicker">Writing</p>
           <h2>What I've learned, written down</h2>
+          <p class="writing-subtitle">Live sync from Medium (<a href="https://medium.com/@riyajoshi1325" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">@riyajoshi1325</a>)</p>
         </div>
 
-        <div class="writing">
-          <a class="card article reveal" href="https://medium.com/@riyajoshi1325/my-ai-model-kept-inventing-blood-pressure-readings-heres-how-i-stopped-it-dc31b6a26fa0" target="_blank" rel="noopener">
+        <!-- Toolbar: Counter -->
+        <div class="writing-toolbar reveal">
+          <div class="writing-counter" id="writingCounter">
+            <span class="live-dot" title="Live sync active"></span>
+            <span id="writingCounterText">Loading Medium articles...</span>
+          </div>
+        </div>
+
+        <div class="writing" id="writingGrid">
+          <a class="card article reveal in" href="https://medium.com/@riyajoshi1325/your-ai-has-goldfish-memory-9-ways-to-fix-it-and-slash-your-token-bill-cbcfe8c594d5" target="_blank" rel="noopener">
+            <div class="article-cover">
+              <img src="https://cdn-images-1.medium.com/max/772/1*AsIuyB5ONY-L6eb6H0sa2g.png" alt="Your AI Has Goldfish Memory" loading="lazy">
+              <span class="article-tag">AI Agent &amp; LLM</span>
+            </div>
+            <div class="article-body">
+              <span class="article-meta">Medium · Nov 24, 2026 · 7 min read</span>
+              <h3>Your AI Has Goldfish Memory: 9 Ways to Fix It and Slash Your Token Bill</h3>
+              <p>A simple guide to memory in AI agents and chatbots. Why context windows alone aren't enough and how to build persistent memory architectures.</p>
+              <div class="article-foot">
+                <span class="article-author"><span class="article-avatar">RJ</span>Riya Joshi</span>
+                <span class="link-arrow">Read article <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+              </div>
+            </div>
+          </a>
+          <a class="card article reveal in" href="https://medium.com/@riyajoshi1325/my-ai-model-kept-inventing-blood-pressure-readings-heres-how-i-stopped-it-dc31b6a26fa0" target="_blank" rel="noopener">
             <div class="article-cover">
               <img src="images/blog-bp-readings.png" alt="Diagram of BackpackEMR's offline-first pipeline" loading="lazy">
               <span class="article-tag">Clinical AI</span>
@@ -2085,7 +2308,7 @@
               </div>
             </div>
           </a>
-          <a class="card article reveal" href="https://medium.com/@riyajoshi1325/5-things-that-broke-when-i-shipped-offline-ai-as-a-windows-installer-9797fcdedb1d" target="_blank" rel="noopener">
+          <a class="card article reveal in" href="https://medium.com/@riyajoshi1325/5-things-that-broke-when-i-shipped-offline-ai-as-a-windows-installer-9797fcdedb1d" target="_blank" rel="noopener">
             <div class="article-cover">
               <img src="images/blog-windows-installer.png" alt="Diagram of BackpackEMR v2 running on one clinic laptop" loading="lazy">
               <span class="article-tag">Offline AI</span>
@@ -2100,27 +2323,64 @@
               </div>
             </div>
           </a>
-          <a class="card article reveal" href="https://www.amazon.in/Sprinkle-Possibilities-Anthology-Stories-Students/dp/9363550613?s=bazaar" target="_blank" rel="noopener">
-            <div class="article-cover book-cover">
-              <img src="images/book-cover.jpg" alt="Cover of A Sprinkle of Possibilities" loading="lazy">
-              <img src="images/book-author-page.jpg" alt="Riya Joshi's author page in the book" loading="lazy">
-              <span class="article-tag">Book</span>
-            </div>
-            <div class="article-body">
-              <span class="article-meta">Anthology · Jan 2025 · Evincepub Publishing</span>
-              <h3>A Sprinkle of Possibilities</h3>
-              <p>An anthology of short stories by young authors. My story and author profile are featured inside, and I was part of its launch event.</p>
-              <div class="article-foot">
-                <span class="article-author"><span class="article-avatar">RJ</span>Riya Joshi</span>
-                <span class="link-arrow">View on Amazon <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
-              </div>
-            </div>
-          </a>
         </div>
+
+        <nav class="pager" id="writingPager" aria-label="Writing pages"></nav>
+
         <div class="writing-more reveal">
           <a class="link-arrow" href="https://medium.com/@riyajoshi1325" target="_blank" rel="noopener">See all articles on Medium <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
         </div>
+      </div>
+    </section>
 
+    <!-- PUBLISHED BOOK -->
+    <section id="book">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Published Work</p>
+          <h2>Author &amp; Creative Writing</h2>
+        </div>
+
+        <div class="card book-spotlight reveal">
+          <div class="book-visuals">
+            <div class="book-img-wrap">
+              <img src="images/book-cover.jpg" alt="Cover of A Sprinkle of Possibilities" class="book-main-img" loading="lazy">
+              <img src="images/book-author-page.jpg" alt="Riya Joshi's author page in the book" class="book-author-img" loading="lazy">
+            </div>
+            <span class="book-badge">Published Author</span>
+          </div>
+
+          <div class="book-content">
+            <div class="book-meta">
+              <span class="book-tag">National Anthology</span>
+              <span class="book-date">Jan 2025 · Evincepub Publishing</span>
+            </div>
+            <h3 class="book-title">A Sprinkle of Possibilities</h3>
+            <p class="book-desc">
+              A curated national anthology of short stories by young authors. My original short story and author profile are officially featured inside, and I was honored to be part of the official book launch event.
+            </p>
+            <div class="book-highlights">
+              <div class="book-stat">
+                <span class="stat-num">Featured</span>
+                <span class="stat-lbl">Original Story</span>
+              </div>
+              <div class="book-stat">
+                <span class="stat-num">Evincepub</span>
+                <span class="stat-lbl">Publisher</span>
+              </div>
+              <div class="book-stat">
+                <span class="stat-num">Paperback</span>
+                <span class="stat-lbl">Amazon India</span>
+              </div>
+            </div>
+            <div class="book-actions">
+              <a class="btn btn-primary" href="https://www.amazon.in/Sprinkle-Possibilities-Anthology-Stories-Students/dp/9363550613?s=bazaar" target="_blank" rel="noopener">
+                View on Amazon <svg width="14" height="14"><use href="#i-arrow"/></svg>
+              </a>
+              <span class="book-note">Available on Amazon India &amp; Major Bookstores</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -2378,6 +2638,153 @@
 
     paginate('projectGrid', 'pager', 'projects', 3);
     paginate('certGrid', 'certPager', 'credentials', 3);
+
+    // Medium Auto-Flow & 3-Cards-Per-Page Pagination
+    (async function initMediumWriting() {
+      const writingGrid = document.getElementById('writingGrid');
+      const writingPager = document.getElementById('writingPager');
+      const counterText = document.getElementById('writingCounterText');
+      if (!writingGrid || !writingPager) return;
+
+      const perPage = 3; // Max 3 blogs at once per page
+      let currentPage = 0;
+
+      function renderPage(page, scroll = false) {
+        const cards = Array.from(writingGrid.children);
+        if (!cards.length) return;
+
+        const totalPages = Math.ceil(cards.length / perPage);
+        if (page < 0) page = 0;
+        if (page >= totalPages) page = totalPages - 1;
+        currentPage = page;
+
+        cards.forEach((card, idx) => {
+          const isVisible = Math.floor(idx / perPage) === page;
+          card.hidden = !isVisible;
+          card.style.display = isVisible ? 'flex' : 'none';
+          if (isVisible) {
+            card.classList.remove('in');
+            void card.offsetWidth; // re-trigger smooth CSS transition
+            card.classList.add('in');
+          }
+        });
+
+        // Update counter
+        if (counterText) {
+          const start = page * perPage + 1;
+          const end = Math.min((page + 1) * perPage, cards.length);
+          counterText.textContent = `Showing articles ${start}–${end} of ${cards.length}`;
+        }
+
+        // Render pager buttons
+        writingPager.innerHTML = '';
+        if (totalPages <= 1) {
+          writingPager.hidden = true;
+          writingPager.style.display = 'none';
+          return;
+        }
+        writingPager.hidden = false;
+        writingPager.style.display = 'flex';
+
+        const makeBtn = (label, target, opts = {}) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'page-btn';
+          b.textContent = label;
+          if (opts.ariaLabel) b.setAttribute('aria-label', opts.ariaLabel);
+          if (opts.current) b.setAttribute('aria-current', 'page');
+          b.disabled = target < 0 || target >= totalPages;
+          b.addEventListener('click', () => renderPage(target, true));
+          writingPager.appendChild(b);
+        };
+
+        makeBtn('← Prev', page - 1, { ariaLabel: 'Previous page' });
+
+        for (let p = 0; p < totalPages; p++) {
+          makeBtn(String(p + 1), p, { current: p === page, ariaLabel: 'Page ' + (p + 1) });
+        }
+
+        makeBtn('Next →', page + 1, { ariaLabel: 'Next page' });
+
+        if (scroll) {
+          document.getElementById('writing').scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+
+      // Initial render for static fallback cards
+      renderPage(0, false);
+
+      try {
+        const rssFeed = encodeURIComponent('https://medium.com/feed/@riyajoshi1325');
+        const res = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${rssFeed}`);
+        const data = await res.json();
+
+        if (data.status === 'ok' && Array.isArray(data.items) && data.items.length > 0) {
+          writingGrid.innerHTML = '';
+
+          data.items.forEach((item) => {
+            const raw = item.content || item.description || '';
+            
+            // Extract cover image (filtering out tracking pixels)
+            const imgMatches = raw.match(/<img[^>]+src=["']([^"']+)["']/gi) || [];
+            let coverImg = null;
+            for (const imgTag of imgMatches) {
+              const srcMatch = imgTag.match(/src=["']([^"']+)["']/i);
+              if (srcMatch && srcMatch[1] && !srcMatch[1].includes('stat?') && !srcMatch[1].includes('/_/stat')) {
+                coverImg = srcMatch[1];
+                break;
+              }
+            }
+            if (!coverImg && item.thumbnail && !item.thumbnail.includes('stat')) {
+              coverImg = item.thumbnail;
+            }
+
+            // Clean excerpt
+            let excerpt = raw.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+            if (excerpt.length > 175) excerpt = excerpt.substring(0, 175).trim() + '...';
+
+            // Reading time estimation
+            const words = raw.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+            const readMins = Math.max(3, Math.round(words / 220));
+
+            // Formatted Date & Category Tag
+            const tag = (item.categories && item.categories.length)
+              ? item.categories[0].replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
+              : 'Article';
+            const dateStr = item.pubDate ? new Date(item.pubDate).toLocaleDateString('en-US', {
+              month: 'short', day: 'numeric', year: 'numeric'
+            }) : 'Medium';
+
+            const card = document.createElement('a');
+            card.className = 'card article reveal in';
+            card.href = item.link;
+            card.target = '_blank';
+            card.rel = 'noopener';
+            card.innerHTML = `
+              <div class="article-cover">
+                ${coverImg ? `<img src="${coverImg}" alt="${item.title.replace(/"/g, '&quot;')}" loading="lazy" onerror="this.remove();">` : ''}
+                <span class="article-tag">${tag}</span>
+              </div>
+              <div class="article-body">
+                <span class="article-meta">Medium · ${dateStr} · ${readMins} min read</span>
+                <h3>${item.title}</h3>
+                <p>${excerpt}</p>
+                <div class="article-foot">
+                  <span class="article-author"><span class="article-avatar">RJ</span>Riya Joshi</span>
+                  <span class="link-arrow">Read article <svg width="14" height="14"><use href="#i-arrow"/></svg></span>
+                </div>
+              </div>
+            `;
+            writingGrid.appendChild(card);
+          });
+
+          // Re-render pagination with the full live Medium items (3 per page)
+          renderPage(0, false);
+        }
+      } catch (err) {
+        console.warn('Medium live fetch error, continuing with fallback:', err);
+      }
+    })();
 
     // Email buttons: on computers open Gmail compose with Riya's address in "To";
     // on phones keep mailto: so the Gmail / Mail app opens instead.
