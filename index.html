@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Riya Joshi — Software Engineer</title>
-  <meta name="description" content="Riya Joshi — Graduate Software Engineer building offline AI systems for healthcare: LLMs, RAG, voice AI and FastAPI backends.">
+  <title>Riya Joshi — Software Engineer | Full-Stack &amp; AI Engineering</title>
+  <meta name="description" content="Riya Joshi — Software Engineer building offline-first React Native/React apps, FastAPI, Node.js, and Spring Boot backends, and agentic AI systems (LangGraph, MCP, RAG, local LLMs).">
   <meta name="theme-color" content="#4f46e5">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Riya Joshi — Software Engineer">
-  <meta property="og:description" content="Full-stack developer and AI engineer building offline clinical AI (Backpack AI), RAG, voice AI and FastAPI backends.">
+  <meta property="og:title" content="Riya Joshi — Software Engineer | Full-Stack &amp; AI Engineering">
+  <meta property="og:description" content="Full-stack and AI engineer building offline-first React Native/React apps, FastAPI/Node.js/Spring Boot backends, Backpack EMR / Backpack AI, and agentic AI systems.">
   <meta property="og:image" content="https://riya-joshi.vercel.app/images/photo.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234f46e5'/%3E%3Cstop offset='1' stop-color='%23db2777'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23fff' text-anchor='middle'%3ERJ%3C/text%3E%3C/svg%3E">
@@ -736,7 +736,7 @@
 
     .cover {
       position: relative;
-      aspect-ratio: 16 / 9;
+      aspect-ratio: 16 / 8;
       border-bottom: 1px solid var(--border);
       overflow: hidden;
       display: flex;
@@ -787,10 +787,10 @@
       color: #17151f;
     }
 
-    .project-body { padding: 1.6rem; display: flex; flex-direction: column; gap: 0.85rem; flex: 1; }
-    .project-body h3 { font-size: 1.22rem; }
-    .project-body p { font-size: 0.98rem; line-height: 1.6; color: var(--muted); }
-    .project-links { display: flex; gap: 1.35rem; margin-top: auto; padding-top: 0.5rem; }
+    .project-body { padding: 1.25rem 1.35rem; display: flex; flex-direction: column; gap: 0.65rem; flex: 1; }
+    .project-body h3 { font-size: 1.18rem; }
+    .project-body p { font-size: 0.94rem; line-height: 1.52; color: var(--muted); }
+    .project-links { display: flex; gap: 1.35rem; margin-top: auto; padding-top: 0.35rem; }
 
     .c5 { background: linear-gradient(135deg, #0f766e, #22d3ee); }
     .c6 { background: linear-gradient(135deg, #1e3a8a, #6366f1); }
@@ -802,7 +802,7 @@
       justify-content: center;
       align-items: center;
       gap: 0.5rem;
-      margin-top: 2.25rem;
+      margin-top: 1.25rem;
     }
 
     .page-btn {
@@ -954,9 +954,12 @@
       display: flex;
       justify-content: center;
       align-items: center;
+      padding: 1.5rem 1rem;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.08), rgba(79, 70, 229, 0.06));
       padding: 1.75rem 1rem;
       background: var(--surface-2);
       border: 1px solid var(--border);
+      border-radius: 14px;
       border-radius: var(--radius, 14px);
     }
     .book-img-wrap {
@@ -970,6 +973,7 @@
       aspect-ratio: 3 / 4.2;
       object-fit: cover;
       border-radius: 8px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
       box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
       transform: rotate(-3deg);
       transition: transform 0.3s ease;
@@ -980,6 +984,7 @@
       aspect-ratio: 3 / 4.2;
       object-fit: cover;
       border-radius: 8px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
       transform: rotate(3deg);
       transition: transform 0.3s ease;
@@ -990,18 +995,23 @@
       position: absolute;
       top: 0.85rem;
       left: 0.85rem;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #fff;
       background: var(--surface);
       color: var(--accent);
       font-size: 0.75rem;
+      font-weight: 700;
       font-weight: 600;
       padding: 0.25rem 0.65rem;
       border-radius: 999px;
+      box-shadow: 0 2px 8px rgba(217, 119, 6, 0.4);
       border: 1px solid var(--border);
       box-shadow: var(--shadow);
     }
     .book-content {
       display: flex;
       flex-direction: column;
+      gap: 0.9rem;
       gap: 0.95rem;
     }
     .book-meta {
@@ -1040,6 +1050,8 @@
     }
     .book-highlights {
       display: flex;
+      gap: 1.5rem;
+      padding: 0.85rem 0;
       gap: 2rem;
       padding: 0.9rem 0;
       border-top: 1px solid var(--border);
@@ -1063,11 +1075,14 @@
     .book-actions {
       display: flex;
       align-items: center;
+      gap: 1rem;
       gap: 1.25rem;
       flex-wrap: wrap;
+      margin-top: 0.2rem;
       margin-top: 0.25rem;
     }
     .book-note {
+      font-size: 0.85rem;
       font-size: 0.88rem;
       color: var(--faint);
     }
@@ -1788,19 +1803,19 @@
           </div>
           <div class="eyebrow">
             <span class="eyebrow-tag">Now</span>
-            Graduate Software Engineer at Igniters Hub
+            Graduate Engineer Trainee at Igniters Hub
           </div>
         </div>
 
         <h1>Hi, I'm <span class="grad">Riya Joshi</span></h1>
-        <p class="hero-role">Full-Stack Developer &amp; AI Engineer</p>
+        <p class="hero-role">Software Engineer | Full-Stack &amp; AI Engineering</p>
 
         <p class="hero-lead">
-          I build <b>full-stack web apps</b> with React, Node.js and FastAPI, and <b>AI features</b> like RAG, local LLMs and voice-to-text. At Igniters Hub I work on Backpack AI, an offline clinical assistant for community health workers.
+          I build <b>offline-first React Native &amp; React apps</b>, <b>FastAPI, Node.js, and Spring Boot backends</b>, and <b>agentic AI systems</b> (LangGraph, MCP, RAG, local LLMs). Built Backpack, an offline-first healthcare platform with LAN and on-device AI, and was named Best Intern of the Session at Igniters Hub.
         </p>
 
         <div class="hero-actions">
-          <a href="https://drive.google.com/file/d/1d3d6N7KyIWcJC-29GazrGDEtHs63-a78/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-resume">
+          <a href="https://drive.google.com/file/d/1FG8l1PHvKQ4ZZbuRv6mMIjqFWxVUkaCQ/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-resume">
             <svg width="17" height="17"><use href="#i-file"/></svg> View Resume
             <svg class="btn-resume-arrow" width="14" height="14"><use href="#i-arrow"/></svg>
           </a>
@@ -1823,8 +1838,8 @@
         <div class="tile tile-wide">
           <div class="tile-icon"><svg width="22" height="22"><use href="#i-trophy"/></svg></div>
           <div>
-            <div class="tile-title">Best Intern of the Quarter</div>
-            <div class="tile-sub">Igniters Hub, 2026 · then promoted to full-time</div>
+            <div class="tile-title">Best Intern of the Session</div>
+            <div class="tile-sub">Igniters Hub, 2026 · promoted to Graduate Engineer Trainee</div>
           </div>
         </div>
         <div class="tile">
@@ -1868,26 +1883,25 @@
             <div class="roles">
               <div class="role">
                 <div class="role-top">
-                  <h4>Graduate Software Engineer</h4>
+                  <h4>Graduate Engineer Trainee (Software Engineering)</h4>
                   <span class="role-date">Sep 2026 — Present</span>
                 </div>
                 <ul class="bullets">
-                  <li>Promoted from intern to full-time engineer.</li>
-                  <li>Build backend services in Python and FastAPI for healthcare products.</li>
-                  <li>Design databases, background task queues and APIs used by health workers in the field.</li>
-                  <li>Package the app for offline use and run it as a service on Windows and Linux with PyInstaller, NSSM and WSL.</li>
+                  <li><b>Cortex / Cabin4J:</b> Contributing to requirements analysis, system design, and initial backend/AI workflows for an AI platform (Spring Boot, Spring AI, LangChain4j, RAG, MCP).</li>
+                  <li><b>FundTQ:</b> Contributing to PRD/Figma review, startup valuation modeling (DCF, WACC, CAPM), and early development for a Financial Data Room product.</li>
+                  <li><b>DPDP Compliance:</b> Researched India's DPDP Act and privacy tools (Fides, OneTrust, Securiti), delivering AES-256-GCM envelope encryption POCs and compliance guidance for internal software.</li>
                 </ul>
               </div>
               <div class="role">
                 <div class="role-top">
-                  <h4>Software Development Intern <span class="badge">★ Best Intern of the Quarter</span></h4>
+                  <h4>Software Development Intern <span class="badge">★ Best Intern of the Session</span></h4>
                   <span class="role-date">Jan 2026 — Aug 2026</span>
                 </div>
                 <ul class="bullets">
-                  <li>Built Backpack AI, an offline clinical assistant for community health workers.</li>
-                  <li>Designed a hybrid LLM setup — Ollama locally, Groq in the cloud — with ChromaDB for RAG retrieval.</li>
-                  <li>Built a voice-to-notes pipeline with FFmpeg, DeepFilterNet and Whisper, supporting 5+ Indian languages.</li>
-                  <li>Added medicine conflict alerts that flag drug–drug interactions using the DDInter database.</li>
+                  <li>Awarded <b>Best Intern of the Session</b> (Igniters Hub, 2026).</li>
+                  <li><b>Backpack EMR / Backpack AI (Offline App &amp; Web):</b> Built an offline-first React Native (TypeScript) mobile app and offline-capable React/Expo web app with intake, revisit, and drug/allergy safety screens, local SQLite state, FastAPI/Express.js APIs, PostgreSQL delta sync, and pytest/Jest tests.</li>
+                  <li><b>Laptop Wi-Fi Package &amp; On-Device AI:</b> Packaged a laptop-hosted inference server (FastAPI, Ollama Qwen 2.5, ChromaDB RAG) so multiple phones can use AI over camp Wi-Fi without internet, plus an on-device pipeline (llama.rn, whisper.rn, GGUF) for field visits.</li>
+                  <li><b>AI Performance Optimization:</b> Cut offline local LLM response time by ~50% (from 5–6 min to under 3 min) via background pre-computation, SSE streaming, and llama.cpp batching.</li>
                 </ul>
               </div>
             </div>
@@ -1897,14 +1911,12 @@
             <div class="company" style="margin-bottom:1rem">
               <div class="logo-box">BS</div>
               <div>
-                <h3>BSNL</h3>
-                <p>Industrial Trainee · Haldwani, Uttarakhand</p>
-                <!-- TODO: add training dates -->
+                <h3>Bharat Sanchar Nigam Limited (BSNL)</h3>
+                <p>Industrial Trainee · Jul 2025 — Aug 2025 · Haldwani</p>
               </div>
             </div>
             <ul class="bullets">
-              <li>Trained on SAP ERP and core networking (TCP/IP, DNS, DHCP).</li>
-              <li>Learned how telecom infrastructure works: optical fibre networks and digital switching.</li>
+              <li>Completed industrial training in SAP ERP workflows, TCP/IP networking (DNS, DHCP), and fiber-optic switching.</li>
             </ul>
           </div>
 
@@ -1942,12 +1954,12 @@
             <div class="card side-card reveal">
               <p class="side-label">Focus areas</p>
               <div class="chips">
-                <span class="chip">Full-stack web</span>
-                <span class="chip">React</span>
-                <span class="chip">Node.js</span>
-                <span class="chip">FastAPI</span>
-                <span class="chip">LLMs &amp; RAG</span>
-                <span class="chip">Voice AI</span>
+                <span class="chip">Full-Stack</span>
+                <span class="chip">React Native &amp; React</span>
+                <span class="chip">FastAPI &amp; Spring Boot</span>
+                <span class="chip">LangGraph &amp; MCP</span>
+                <span class="chip">RAG &amp; Local LLMs</span>
+                <span class="chip">DevOps &amp; GitOps</span>
               </div>
             </div>
           </div>
@@ -1961,16 +1973,16 @@
         <div class="card featured reveal">
           <div class="featured-body">
             <p class="kicker">Featured work · Igniters Hub</p>
-            <h3>Backpack AI</h3>
-            <p>An offline clinical assistant for community health workers in places with poor or no internet. A guided 8-step flow takes a visit from voice intake to diagnosis and an EMR report, and the app checks prescriptions for risky drug combinations.</p>
+            <h3>Backpack EMR / Backpack AI</h3>
+            <p>An offline-first healthcare platform and AI clinical assistant for community health workers in low-connectivity areas. Combines a React Native mobile app and React/Expo web app with local SQLite state, PostgreSQL delta sync, a laptop-hosted camp Wi-Fi inference server, and on-device AI.</p>
 
             <div class="feature-list">
-              <div class="feature"><b>Voice to notes</b><span>FFmpeg audio processing, DeepFilterNet noise removal and Whisper speech-to-text, 5+ languages.</span></div>
-              <div class="feature"><b>Hybrid LLM</b><span>Ollama runs locally; Groq is used when online.</span></div>
-              <div class="feature"><b>RAG answers</b><span>ChromaDB retrieval so answers come from medical documents.</span></div>
-              <div class="feature"><b>Medicine conflict alerts</b><span>Flags drug–drug interactions from the DDInter database, with severity and a recommended action. The clinician can review or override.</span></div>
-              <div class="feature"><b>Guided visit flow</b><span>Voice intake → registration → consultation → AI questions → diagnosis → EMR report.</span></div>
-              <div class="feature"><b>Works offline</b><span>Shipped as a one-click Windows installer; switches between offline and online mode.</span></div>
+              <div class="feature"><b>Offline-first App &amp; Web</b><span>React Native (TypeScript) mobile &amp; React/Expo web with intake, revisit, and drug/allergy safety screens.</span></div>
+              <div class="feature"><b>Local-first Sync</b><span>SQLite (op-sqlite, expo-sqlite) local state with FastAPI/Express.js APIs and PostgreSQL delta sync.</span></div>
+              <div class="feature"><b>Laptop Wi-Fi Package</b><span>Laptop-hosted FastAPI + Ollama (Qwen 2.5) + ChromaDB RAG server so multiple phones share AI over camp Wi-Fi.</span></div>
+              <div class="feature"><b>On-Device AI</b><span>llama.rn, whisper.rn, and GGUF pipeline for offline field visits without a laptop server.</span></div>
+              <div class="feature"><b>~50% Faster Inference</b><span>Cut local LLM response time from 5–6 min to under 3 min via background pre-computation, SSE streaming, and llama.cpp batching.</span></div>
+              <div class="feature"><b>Tested &amp; Reliable</b><span>Verified with automated pytest and Jest test suites for clinical safety and sync.</span></div>
             </div>
 
             <div class="featured-links">
@@ -1981,15 +1993,15 @@
 
           <div class="pipeline" aria-label="How Backpack AI works">
             <p class="pipe-title">How it works</p>
-            <div class="pipe-step"><span class="pipe-num">1</span><div><b>Health worker speaks</b><small>Any of 5+ languages</small></div></div>
+            <div class="pipe-step"><span class="pipe-num">1</span><div><b>Intake &amp; voice capture</b><small>React Native / Expo + whisper.rn</small></div></div>
             <div class="pipe-arrow"><svg width="16" height="16"><use href="#i-down"/></svg></div>
-            <div class="pipe-step"><span class="pipe-num">2</span><div><b>Clean &amp; transcribe</b><small>FFmpeg → DeepFilterNet → Whisper</small></div></div>
+            <div class="pipe-step"><span class="pipe-num">2</span><div><b>Local-first state</b><small>SQLite (op-sqlite / expo-sqlite)</small></div></div>
             <div class="pipe-arrow"><svg width="16" height="16"><use href="#i-down"/></svg></div>
-            <div class="pipe-step"><span class="pipe-num">3</span><div><b>Understand &amp; retrieve</b><small>Ollama / Groq + ChromaDB</small></div></div>
+            <div class="pipe-step"><span class="pipe-num">3</span><div><b>Camp Wi-Fi or on-device AI</b><small>Ollama Qwen 2.5 + ChromaDB / llama.rn</small></div></div>
             <div class="pipe-arrow"><svg width="16" height="16"><use href="#i-down"/></svg></div>
-            <div class="pipe-step"><span class="pipe-num">4</span><div><b>Diagnosis &amp; prescription</b><small>Suggested diagnoses and lab tests</small></div></div>
+            <div class="pipe-step"><span class="pipe-num">4</span><div><b>Fast SSE streaming</b><small>Pre-computation + llama.cpp batching</small></div></div>
             <div class="pipe-arrow"><svg width="16" height="16"><use href="#i-down"/></svg></div>
-            <div class="pipe-step"><span class="pipe-num">5</span><div><b>Conflict check &amp; EMR report</b><small>DDInter drug-interaction alerts</small></div></div>
+            <div class="pipe-step"><span class="pipe-num">5</span><div><b>Safety check &amp; delta sync</b><small>Drug/allergy alerts → PostgreSQL</small></div></div>
           </div>
 
         </div>
@@ -2013,9 +2025,9 @@
               <span class="cover-name">Meetzy</span>
             </div>
             <div class="project-body">
-              <h3>Meetzy — Video Calling App</h3>
-              <p>Video calling built on WebRTC with WebSocket signaling. Supports screen sharing, chat and rooms, using STUN/TURN to connect across networks.</p>
-              <div class="chips"><span class="chip">WebRTC</span><span class="chip">WebSockets</span><span class="chip">Node.js</span><span class="chip">React</span></div>
+              <h3>Meetzy — Agentic AI Video Platform</h3>
+              <p>FastAPI AI service (Whisper, ChromaDB RAG, 3-layer memory, 6-tool MCP, LangGraph HITL) paired with multi-party WebRTC, cutting the JS bundle from 210 kB to 80 kB.</p>
+              <div class="chips"><span class="chip">LangGraph</span><span class="chip">MCP</span><span class="chip">ChromaDB</span><span class="chip">FastAPI</span><span class="chip">WebRTC</span><span class="chip">Socket.IO</span></div>
               <div class="project-links">
                 <a class="link-arrow" href="https://meetzy-frontend11.onrender.com" target="_blank" rel="noopener">Live demo <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
                 <a class="link-arrow" href="https://github.com/RiyaJoshi0103/MeetZy" target="_blank" rel="noopener">Code <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
@@ -2030,9 +2042,9 @@
               <span class="cover-name">GitVerse</span>
             </div>
             <div class="project-body">
-              <h3>GitVerse — Version Control System</h3>
-              <p>A Git-like version control system with staging, commits, branches and push/pull. Containerized with Docker and deployed on AWS EC2 with Kubernetes and ArgoCD.</p>
-              <div class="chips"><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">AWS EC2</span><span class="chip">ArgoCD</span></div>
+              <h3>GitVerse — Version Control &amp; GitOps Platform</h3>
+              <p>Git-inspired VCS (init, add, commit, push, pull, revert) with JWT auth and automated CI/CD via GitHub Actions, Docker Hub, Helm, and ArgoCD.</p>
+              <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">ArgoCD</span></div>
               <div class="project-links">
                 <a class="link-arrow" href="https://github.com/RiyaJoshi0103/GitVerseClean" target="_blank" rel="noopener">Code <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
               </div>
@@ -2136,39 +2148,39 @@
 
         <div class="skills">
           <div class="card skill-card reveal">
-            <h3><svg width="18" height="18"><use href="#i-globe"/></svg> Frontend</h3>
+            <h3><svg width="18" height="18"><use href="#i-code"/></svg> Languages</h3>
             <div class="chips">
-              <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">React Native</span><span class="chip">Google Stitch</span><span class="chip">Google AI Studio</span><span class="chip">JavaScript (ES6+)</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Responsive UI</span>
+              <span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">JavaScript</span><span class="chip">Java</span><span class="chip">SQL</span>
             </div>
           </div>
           <div class="card skill-card reveal">
-            <h3><svg width="18" height="18"><use href="#i-code"/></svg> Backend</h3>
+            <h3><svg width="18" height="18"><use href="#i-globe"/></svg> Frontend</h3>
             <div class="chips">
-              <span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">Pydantic</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">REST APIs</span><span class="chip">WebSockets</span><span class="chip">WebRTC</span><span class="chip">JWT / Passport auth</span>
+              <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">HTML</span><span class="chip">CSS</span>
+            </div>
+          </div>
+          <div class="card skill-card reveal">
+            <h3><svg width="18" height="18"><use href="#i-code"/></svg> Backend &amp; APIs</h3>
+            <div class="chips">
+              <span class="chip">FastAPI</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Spring Boot</span><span class="chip">REST APIs</span><span class="chip">SSE</span><span class="chip">WebRTC</span><span class="chip">Socket.IO</span>
+            </div>
+          </div>
+          <div class="card skill-card reveal">
+            <h3><svg width="18" height="18"><use href="#i-cpu"/></svg> AI/LLM &amp; Agentic</h3>
+            <div class="chips">
+              <span class="chip">LangGraph</span><span class="chip">MCP</span><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">Ollama</span><span class="chip">Groq</span><span class="chip">llama.rn</span><span class="chip">whisper.rn</span><span class="chip">Spring AI</span><span class="chip">LangChain4j</span>
             </div>
           </div>
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-file"/></svg> Databases</h3>
             <div class="chips">
-              <span class="chip">MongoDB</span><span class="chip">Couchbase</span><span class="chip">SQL</span><span class="chip">ChromaDB (vector)</span>
+              <span class="chip">PostgreSQL (Neon)</span><span class="chip">SQLite (op-sqlite, expo-sqlite)</span><span class="chip">MongoDB</span><span class="chip">ChromaDB</span>
             </div>
           </div>
           <div class="card skill-card reveal">
-            <h3><svg width="18" height="18"><use href="#i-cpu"/></svg> AI &amp; ML</h3>
+            <h3><svg width="18" height="18"><use href="#i-cloud"/></svg> DevOps &amp; Tools</h3>
             <div class="chips">
-              <span class="chip">Claude (Skills &amp; Artifacts)</span><span class="chip">ElevenLabs (Voice Agents)</span><span class="chip">NotebookLM</span><span class="chip">Julius AI (Data Insights)</span><span class="chip">Ollama</span><span class="chip">Groq</span><span class="chip">Llama 3.1</span><span class="chip">Qwen</span><span class="chip">RAG</span><span class="chip">Whisper</span><span class="chip">DeepFilterNet</span><span class="chip">Prompt Engineering</span><span class="chip">AI Agent Workflows</span>
-            </div>
-          </div>
-          <div class="card skill-card reveal">
-            <h3><svg width="18" height="18"><use href="#i-code"/></svg> Languages</h3>
-            <div class="chips">
-              <span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">Java</span><span class="chip">C++</span><span class="chip">SQL</span><span class="chip">DSA</span><span class="chip">OOP</span>
-            </div>
-          </div>
-          <div class="card skill-card reveal">
-            <h3><svg width="18" height="18"><use href="#i-cloud"/></svg> DevOps &amp; Cloud</h3>
-            <div class="chips">
-              <span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">AWS EC2</span><span class="chip">ArgoCD</span><span class="chip">Git</span><span class="chip">Linux</span><span class="chip">WSL</span><span class="chip">NSSM</span><span class="chip">PyInstaller</span><span class="chip">Wispr Flow</span><span class="chip">AI Workflow Automation</span>
+              <span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">ArgoCD</span><span class="chip">GitHub Actions</span><span class="chip">Linux</span><span class="chip">Git</span>
             </div>
           </div>
         </div>
@@ -2352,7 +2364,7 @@
 
           <div class="book-content">
             <div class="book-meta">
-              <span class="book-tag">National Anthology</span>
+              <span class="book-tag">Co-author · Anthology</span>
               <span class="book-date">Jan 2025 · Evincepub Publishing</span>
             </div>
             <h3 class="book-title">A Sprinkle of Possibilities</h3>
@@ -2957,13 +2969,13 @@
         const q = query.toLowerCase();
         const has = (re) => re.test(q);
 
-        if (has(/backpack|clinical|whisper|offline ai|ddinter|health ?worker/)) {
-          return `**Backpack AI** is Riya's flagship project at Igniters Hub — an offline clinical assistant for community health workers in places with poor or no internet:\n` +
-                 `- **Voice to notes:** FFmpeg, DeepFilterNet noise removal and Whisper speech-to-text in 5+ Indian languages.\n` +
-                 `- **Hybrid LLM + RAG:** Ollama runs locally, Groq is used when online, with ChromaDB retrieval over medical documents.\n` +
-                 `- **Medicine conflict alerts:** flags drug–drug interactions from the DDInter database, with severity and a recommended action.\n` +
-                 `- **Guided visit flow:** voice intake → registration → consultation → AI questions → diagnosis → EMR report.\n` +
-                 `- **Ships offline:** a one-click Windows installer that switches between offline and online mode.`;
+        if (has(/backpack|clinical|whisper|offline ai|llama\.rn|camp wi-fi|health ?worker/)) {
+          return `**Backpack EMR / Backpack AI** is Riya's flagship project at Igniters Hub — an offline-first healthcare platform with LAN and on-device AI:\n` +
+                 `- **Offline-first App & Web:** React Native (TypeScript) mobile app and React/Expo web app with intake, revisit, and drug/allergy safety screens.\n` +
+                 `- **Local-first Sync:** SQLite (op-sqlite, expo-sqlite) local state, FastAPI/Express.js APIs, PostgreSQL delta sync, and pytest/Jest tests.\n` +
+                 `- **Laptop Wi-Fi Package:** laptop-hosted inference server (FastAPI, Ollama Qwen 2.5, ChromaDB RAG) so multiple phones share AI over camp Wi-Fi without internet.\n` +
+                 `- **On-Device AI:** llama.rn, whisper.rn, and GGUF pipeline for offline field visits.\n` +
+                 `- **Performance:** cut offline local LLM response time by ~50% (5–6 min → under 3 min) via background pre-computation, SSE streaming, and llama.cpp batching.`;
         }
 
         if (has(/\b(zerodha|stock|trading)\b/)) {
@@ -2981,19 +2993,19 @@
                  `[Code](https://github.com/RiyaJoshi0103/Disease-Symptom-prediction-chatbot)`;
         }
 
-        if (has(/\b(igniters?|experience|job|work(ed|ing)?|intern(ship)?|bsnl|role|company)\b/)) {
+        if (has(/\b(igniters?|experience|job|work(ed|ing)?|intern(ship)?|bsnl|role|company|cortex|fundtq|dpdp)\b/)) {
           return `**Riya's experience:**\n` +
-                 `- **Graduate Software Engineer, Igniters Hub** *(Sep 2026 – present)*: promoted from intern to full-time. Builds Python/FastAPI backend services, databases, background task queues and APIs for healthcare products, and packages the app for offline use with PyInstaller, NSSM and WSL.\n` +
-                 `- **Software Development Intern, Igniters Hub** *(Jan 2026 – Aug 2026)*: named **Best Intern of the Quarter**; built Backpack AI.\n` +
-                 `- **Industrial Trainee, BSNL:** SAP ERP, core networking (TCP/IP, DNS, DHCP) and telecom infrastructure.`;
+                 `- **Graduate Engineer Trainee (Software Engineering), Igniters Hub** *(Sep 2026 – present)*: working on **Cortex / Cabin4J** (Spring Boot, Spring AI, LangChain4j, RAG, MCP), **FundTQ** (Financial Data Room & valuation modeling), and **DPDP Compliance** (AES-256-GCM envelope encryption POCs).\n` +
+                 `- **Software Development Intern, Igniters Hub** *(Jan 2026 – Aug 2026)*: named **Best Intern of the Session**; built Backpack EMR / Backpack AI (offline-first React Native & React/Expo, FastAPI/Express, PostgreSQL delta sync, laptop-hosted Ollama Qwen 2.5 + ChromaDB RAG, on-device llama.rn/whisper.rn, and ~50% LLM latency reduction).\n` +
+                 `- **Industrial Trainee, BSNL** *(Jul 2025 – Aug 2025)*: SAP ERP workflows, TCP/IP networking (DNS, DHCP), and fiber-optic switching.`;
         }
 
         if (has(/project|meetzy|wanderlust|gitverse|built|portfolio/)) {
           return `Here are Riya's main projects:\n` +
-                 `- **Backpack AI:** offline clinical assistant (Whisper, Ollama/Groq, ChromaDB, DDInter).\n` +
-                 `- **Meetzy:** WebRTC video calling with screen sharing, chat and rooms. [Live demo](https://meetzy-frontend11.onrender.com) · [Code](https://github.com/RiyaJoshi0103/MeetZy)\n` +
+                 `- **Backpack EMR / Backpack AI:** offline-first healthcare platform with LAN & on-device AI (React Native, FastAPI, Ollama, ChromaDB, llama.rn, whisper.rn).\n` +
+                 `- **Meetzy:** Agentic AI Video Platform (LangGraph, MCP, ChromaDB, FastAPI, WebRTC, Socket.IO). [Live demo](https://meetzy-frontend11.onrender.com) · [Code](https://github.com/RiyaJoshi0103/MeetZy)\n` +
+                 `- **GitVerse:** Version Control & GitOps Platform (Node.js, Express, MongoDB, Docker, Kubernetes, Helm, ArgoCD, GitHub Actions). [Code](https://github.com/RiyaJoshi0103/GitVerseClean)\n` +
                  `- **AI Healthcare Assistant:** telemedicine platform, 1st place at UTH Hackathon 2025. [Code](https://github.com/RiyaJoshi0103/Medical-Chatbot-UTHhack)\n` +
-                 `- **GitVerse:** Git-like version control system on Docker, Kubernetes, AWS EC2 and ArgoCD. [Code](https://github.com/RiyaJoshi0103/GitVerseClean)\n` +
                  `- **Zerodha Clone:** stock trading app. [Live demo](https://zerodha-frontend1.onrender.com)\n` +
                  `- **WanderLust:** Airbnb-style rental listings. [Live demo](https://wanderlust-airbnb11.onrender.com/)\n` +
                  `- **Network Anomaly Detection** and **ROBO-DOC** (ML).`;
@@ -3001,12 +3013,12 @@
 
         if (has(/skill|stack|\btech|python|fastapi|react|language|framework|tools?\b/)) {
           return `**Riya's toolkit:**\n` +
-                 `- **Frontend:** React, Next.js, React Native, JavaScript (ES6+), HTML, CSS.\n` +
-                 `- **Backend:** FastAPI, Flask, Pydantic, Node.js, Express, REST APIs, WebSockets, WebRTC, JWT / Passport auth.\n` +
-                 `- **Databases:** MongoDB, Couchbase, SQL, ChromaDB.\n` +
-                 `- **AI & ML:** Ollama, Groq, Llama 3.1, Qwen, RAG, Whisper, DeepFilterNet, FFmpeg, Vertex AI, TensorFlow, scikit-learn.\n` +
-                 `- **Languages:** Python, JavaScript, Java, C++, SQL.\n` +
-                 `- **DevOps & Cloud:** Docker, Kubernetes, AWS EC2, ArgoCD, Git, Linux, WSL, NSSM, PyInstaller.`;
+                 `- **Languages:** Python, TypeScript, JavaScript, Java, SQL.\n` +
+                 `- **Frontend:** React, Next.js, React Native, Expo.\n` +
+                 `- **Backend & APIs:** FastAPI, Node.js, Express.js, Spring Boot, REST APIs, SSE, WebRTC, Socket.IO.\n` +
+                 `- **AI/LLM & Agentic:** LangGraph, MCP, RAG, LangChain, Ollama, Groq, llama.rn, whisper.rn, Spring AI, LangChain4j.\n` +
+                 `- **Databases:** PostgreSQL (Neon), SQLite (op-sqlite, expo-sqlite), MongoDB, ChromaDB.\n` +
+                 `- **DevOps & Tools:** Docker, Kubernetes, Helm, ArgoCD, GitHub Actions, Linux, Git.`;
         }
 
         if (has(/kickbox|karate|martial|sport|\bncc\b|achieve|hackathon|award|medal|leetcode|dsa/)) {
@@ -3025,21 +3037,22 @@
                  `- 🏫 **Class 10th** — A B M HR SEC SCHOOL, Haldwani (2019–2020) · **94.2%**`;
         }
 
-        if (has(/certif|google|aws|coursera|course|badge/)) {
+        if (has(/certif|google|aws|coursera|be10x|claude|course|badge/)) {
           return `**Certifications:**\n` +
-                 `- **AWS:** AI on AWS: Tech Talk for Social Impact (Sep 2026), Amazon EC2 Getting Started (May 2025)\n` +
-                 `- **Google Cloud:** MLOps with Agent Platform: Model Evaluation, MLOps for Generative AI (Jul 2026)\n` +
-                 `- **DeepLearning.AI & Stanford (Coursera):** Supervised Machine Learning, Advanced Learning Algorithms (Dec 2024)`;
+                 `- **be10X (Nov 2026):** AI Tools & Claude Workshop\n` +
+                 `- **AWS (Sep 2026 / May 2025):** AI on AWS: Tech Talk for Social Impact, Amazon EC2 Getting Started\n` +
+                 `- **Google Cloud (Jul 2026):** MLOps with Agent Platform: Model Evaluation, MLOps for Generative AI\n` +
+                 `- **DeepLearning.AI & Stanford (Coursera, Dec 2024):** Supervised Machine Learning, Advanced Learning Algorithms`;
         }
 
-        if (has(/book|writ|medium|article|blog|publish|amazon|sprinkle|author/)) {
+        if (has(/book|writ|medium|article|blog|publish|amazon|sprinkle|author|goldfish/)) {
           return `**Writing:**\n` +
-                 `- 📖 **Book:** featured author in *A Sprinkle of Possibilities*, an anthology of short stories by young authors (Evincepub Publishing, Jan 2025). [View on Amazon](https://www.amazon.in/Sprinkle-Possibilities-Anthology-Stories-Students/dp/9363550613)\n` +
-                 `- ✍️ **Medium:** "My AI Model Kept Inventing Blood Pressure Readings. Here's How I Stopped It." and "5 Things That Broke When I Shipped Offline AI as a Windows Installer". [Read on Medium](https://medium.com/@riyajoshi1325)`;
+                 `- 📖 **Book:** Co-author in *A Sprinkle of Possibilities*, an anthology of short stories by young authors (Evincepub Publishing, Jan 2025). [View on Amazon](https://www.amazon.in/Sprinkle-Possibilities-Anthology-Stories-Students/dp/9363550613)\n` +
+                 `- ✍️ **Medium:** "Your AI Has Goldfish Memory: 9 Ways to Fix It and Slash Your Token Bill", "My AI Model Kept Inventing Blood Pressure Readings. Here's How I Stopped It.", and "5 Things That Broke When I Shipped Offline AI as a Windows Installer". [Read on Medium](https://medium.com/@riyajoshi1325)`;
         }
 
         if (has(/\b(resume|cv)\b/)) {
-          return `📄 Here's Riya's resume: [View resume](https://drive.google.com/file/d/1d3d6N7KyIWcJC-29GazrGDEtHs63-a78/view?usp=sharing)`;
+          return `📄 Here's Riya's resume: [View resume](https://drive.google.com/file/d/1FG8l1PHvKQ4ZZbuRv6mMIjqFWxVUkaCQ/view?usp=sharing)`;
         }
 
         if (has(/contact|hire|email|mail|reach|linkedin|whatsapp|phone|number|call|github/)) {
@@ -3056,7 +3069,7 @@
           return `Hi! 👋 Ask me about Riya's **experience**, **Backpack AI**, **projects**, **skills**, **education** or how to **contact** her.`;
         }
 
-        return `Riya Joshi is a **Graduate Software Engineer** at **Igniters Hub** (named Best Intern of the Quarter before her promotion). She builds full-stack apps with React, Node.js and FastAPI, and AI features like RAG, local LLMs and voice-to-text — most notably **Backpack AI**.\n\n` +
+        return `Riya Joshi is a **Graduate Engineer Trainee (Software Engineering)** at **Igniters Hub** (named Best Intern of the Session in 2026). She builds offline-first React Native/React apps, FastAPI, Node.js, and Spring Boot backends, and agentic AI systems (LangGraph, MCP, RAG, local LLMs) — most notably **Backpack EMR / Backpack AI**.\n\n` +
                `Try asking about her **experience**, **projects**, **skills**, **education**, **achievements** or **contact details**.`;
       }
 
