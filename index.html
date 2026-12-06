@@ -89,12 +89,14 @@
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
+    html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
     html { font-size: 17.5px; scroll-behavior: smooth; scroll-padding-top: 6rem; }
 
     body {
       background: var(--bg);
       color: var(--text);
       font-family: var(--font-body);
+      font-size: 1.05rem;
       font-size: 1.08rem;
       line-height: 1.68;
       -webkit-font-smoothing: antialiased;
@@ -736,6 +738,7 @@
 
     .cover {
       position: relative;
+      aspect-ratio: 16 / 8;
       aspect-ratio: 16 / 7.4;
       border-bottom: 1px solid var(--border);
       overflow: hidden;
@@ -787,6 +790,10 @@
       color: #17151f;
     }
 
+    .project-body { padding: 1.25rem 1.35rem; display: flex; flex-direction: column; gap: 0.65rem; flex: 1; }
+    .project-body h3 { font-size: 1.18rem; }
+    .project-body p { font-size: 0.94rem; line-height: 1.52; color: var(--muted); }
+    .project-links { display: flex; gap: 1.35rem; margin-top: auto; padding-top: 0.35rem; }
     .project-body { padding: 1.15rem 1.3rem; display: flex; flex-direction: column; gap: 0.55rem; flex: 1; }
     .project-body h3 { font-size: 1.15rem; }
     .project-body p { font-size: 0.92rem; line-height: 1.48; color: var(--muted); }
@@ -802,6 +809,7 @@
       justify-content: center;
       align-items: center;
       gap: 0.5rem;
+      margin-top: 1.25rem;
       margin-top: 1rem;
     }
 
@@ -1808,14 +1816,16 @@
         </div>
 
         <h1>Hi, I'm <span class="grad">Riya Joshi</span></h1>
+        <p class="hero-role">Software Engineer | Full-Stack &amp; AI Engineering</p>
         <p class="hero-role">Software Engineer · MERN Stack &amp; AI Engineering</p>
 
         <p class="hero-lead">
+          I build <b>offline-first React Native &amp; React apps</b>, <b>FastAPI, Node.js, and Spring Boot backends</b>, and <b>agentic AI systems</b> (LangGraph, MCP, RAG, local LLMs). Built Backpack, an offline-first healthcare platform with LAN and on-device AI, and was named Best Intern of the Session at Igniters Hub.
           My core stack is <b>MERN (MongoDB, Express, React, Node.js)</b>, <b>FastAPI</b>, and <b>agentic AI</b> (LangGraph, MCP, RAG, local LLMs) — and I also build across <b>React Native</b> and <b>Spring Boot</b> for production healthcare and enterprise platforms like Backpack EMR.
         </p>
 
         <div class="hero-actions">
-          <a href="https://drive.google.com/file/d/1FG8l1PHvKQ4ZZbuRv6mMIjqFWxVUkaCQ/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-resume">
+          <a href="https://drive.google.com/file/d/1P8xGaVsY5RmKwSPSY6Ljw-L4GmKZcBlJ/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-resume">
             <svg width="17" height="17"><use href="#i-file"/></svg> View Resume
             <svg class="btn-resume-arrow" width="14" height="14"><use href="#i-arrow"/></svg>
           </a>
@@ -1954,6 +1964,9 @@
             <div class="card side-card reveal">
               <p class="side-label">Focus areas</p>
               <div class="chips">
+                <span class="chip">Full-Stack</span>
+                <span class="chip">React Native &amp; React</span>
+                <span class="chip">FastAPI &amp; Spring Boot</span>
                 <span class="chip">MERN Stack</span>
                 <span class="chip">React &amp; Next.js</span>
                 <span class="chip">FastAPI &amp; Node.js</span>
@@ -2156,12 +2169,14 @@
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-globe"/></svg> Frontend</h3>
             <div class="chips">
+              <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">HTML</span><span class="chip">CSS</span>
               <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">HTML</span><span class="chip">CSS</span>
             </div>
           </div>
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-code"/></svg> Backend &amp; APIs</h3>
             <div class="chips">
+              <span class="chip">FastAPI</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Spring Boot</span><span class="chip">REST APIs</span><span class="chip">SSE</span><span class="chip">WebRTC</span><span class="chip">Socket.IO</span>
               <span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">FastAPI</span><span class="chip">REST APIs</span><span class="chip">WebRTC</span><span class="chip">Socket.IO</span><span class="chip">SSE</span><span class="chip">Spring Boot</span>
             </div>
           </div>
@@ -2174,6 +2189,7 @@
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-file"/></svg> Databases</h3>
             <div class="chips">
+              <span class="chip">PostgreSQL (Neon)</span><span class="chip">SQLite (op-sqlite, expo-sqlite)</span><span class="chip">MongoDB</span><span class="chip">ChromaDB</span>
               <span class="chip">MongoDB</span><span class="chip">PostgreSQL (Neon)</span><span class="chip">SQLite (op-sqlite, expo-sqlite)</span><span class="chip">ChromaDB</span>
             </div>
           </div>
@@ -2417,9 +2433,9 @@
           <div class="card ach-card reveal">
             <h3>Sports &amp; NCC</h3>
             <ul class="ach-list">
-              <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-medal"/></svg></span><span><b>Kickboxing</b> — national silver medalist; qualified for the 2023 World Championship in Portugal</span></li>
-              <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-medal"/></svg></span><span><b>Karate</b> — gold at the All India Open Karate Championship 2022, plus several state medals</span></li>
-              <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-shield"/></svg></span><span><b>NCC</b> — Under Officer, Best Cadet, and holder of the 'C' Certificate</span></li>
+              <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-medal"/></svg></span><span><b>Kickboxing</b> — World Qualifier &amp; National Silver Medalist (2023 World Championship, Portugal)</span></li>
+              <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-medal"/></svg></span><span><b>Karate</b> — Black Belt &amp; All India Gold (All India Open Karate Championship 2022, plus state medals)</span></li>
+              <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-shield"/></svg></span><span><b>NCC</b> — Under Officer, honored as Best Cadet, and holder of the 'C' Certificate</span></li>
             </ul>
           </div>
         </div>
@@ -3011,19 +3027,25 @@
                  `- **Network Anomaly Detection** and **ROBO-DOC** (ML).`;
         }
 
+        if (has(/skill|stack|\btech|python|fastapi|react|language|framework|tools?\b/)) {
+          return `**Riya's toolkit:**\n` +
+                 `- **Languages:** Python, TypeScript, JavaScript, Java, SQL.\n` +
+                 `- **Frontend:** React, Next.js, React Native, Expo.\n` +
+                 `- **Backend & APIs:** FastAPI, Node.js, Express.js, Spring Boot, REST APIs, SSE, WebRTC, Socket.IO.\n` +
         if (has(/skill|stack|mern|\btech|python|fastapi|react|language|framework|tools?\b/)) {
           return `**Riya's core stack is MERN (MongoDB, Express.js, React, Node.js), Python/FastAPI, and Agentic AI**, with production experience in React Native and Spring Boot:\n` +
                  `- **Core Full-Stack (MERN + Python):** MongoDB, Express.js, React, Next.js, Node.js, FastAPI, TypeScript, JavaScript, Python.\n` +
                  `- **AI/LLM & Agentic:** LangGraph, MCP, RAG, LangChain, Ollama, Groq, llama.rn, whisper.rn, Spring AI, LangChain4j.\n` +
+                 `- **Databases:** PostgreSQL (Neon), SQLite (op-sqlite, expo-sqlite), MongoDB, ChromaDB.\n` +
                  `- **Additional Production Tech:** React Native, Expo, Spring Boot, Java, PostgreSQL (Neon), SQLite (op-sqlite, expo-sqlite), ChromaDB.\n` +
                  `- **DevOps & Tools:** Docker, Kubernetes, Helm, ArgoCD, GitHub Actions, Linux, Git.`;
         }
 
-        if (has(/kickbox|karate|martial|sport|\bncc\b|achieve|hackathon|award|medal|leetcode|dsa/)) {
+        if (has(/kickbox|karate|martial|sport|black ?belt|\bncc\b|achieve|hackathon|award|medal|leetcode|dsa/)) {
           return `**Achievements:**\n` +
-                 `- 🥈 **Kickboxing:** national silver medalist; qualified for the 2023 World Championship in Portugal.\n` +
-                 `- 🥇 **Karate:** gold at the All India Open Karate Championship 2022, plus several state medals.\n` +
-                 `- 🎖 **NCC:** Under Officer, Best Cadet, 'C' Certificate.\n` +
+                 `- 🥈 **Kickboxing:** World Qualifier & National Silver Medalist (2023 World Championship, Portugal).\n` +
+                 `- 🥋 **Karate:** Black Belt & All India Gold (All India Open Karate Championship 2022, plus state medals).\n` +
+                 `- 🎖 **NCC:** Under Officer, honored as Best Cadet, 'C' Certificate.\n` +
                  `- 🏆 **Hackathons:** 1st place at UTH Hackathon 2025; Google Girl Hackathon 2024 Round 2; organizer of college UTH and Smart India Hackathon rounds.\n` +
                  `- 💻 **800+ DSA problems** solved on LeetCode and GFG.`;
         }
@@ -3050,7 +3072,7 @@
         }
 
         if (has(/\b(resume|cv)\b/)) {
-          return `📄 Here's Riya's resume: [View resume](https://drive.google.com/file/d/1FG8l1PHvKQ4ZZbuRv6mMIjqFWxVUkaCQ/view?usp=sharing)`;
+          return `📄 Here's Riya's resume: [View resume](https://drive.google.com/file/d/1P8xGaVsY5RmKwSPSY6Ljw-L4GmKZcBlJ/view?usp=sharing)`;
         }
 
         if (has(/contact|hire|email|mail|reach|linkedin|whatsapp|phone|number|call|github/)) {
@@ -3067,6 +3089,7 @@
           return `Hi! 👋 Ask me about Riya's **experience**, **Backpack AI**, **projects**, **skills**, **education** or how to **contact** her.`;
         }
 
+        return `Riya Joshi is a **Graduate Engineer Trainee (Software Engineering)** at **Igniters Hub** (named Best Intern of the Session in 2026). She builds offline-first React Native/React apps, FastAPI, Node.js, and Spring Boot backends, and agentic AI systems (LangGraph, MCP, RAG, local LLMs) — most notably **Backpack EMR / Backpack AI**.\n\n` +
         return `Riya Joshi is a **Graduate Engineer Trainee** at **Igniters Hub** (named Best Intern of the Session in 2026). Her main stack is **MERN (MongoDB, Express.js, React, Node.js), FastAPI, and Agentic AI** (LangGraph, MCP, RAG, local LLMs), alongside production work in React Native and Spring Boot — most notably **Backpack EMR / Backpack AI**.\n\n` +
                `Try asking about her **experience**, **projects**, **skills**, **education**, **achievements** or **contact details**.`;
       }

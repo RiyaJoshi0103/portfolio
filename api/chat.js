@@ -69,13 +69,13 @@ WRITING & PUBLICATIONS
 ACHIEVEMENTS
 - Hackathons: 1st Place, UTH Hackathon 2025; State-Level Rep. (UTU 2025); Round 2, Google Girls Hackathon 2024; UTH & SIH Organizer.
 - 800+ DSA problems solved on LeetCode and GFG.
-- Sports & NCC: World Kickboxing 2023 Qualifier & National Silver Medalist; All India Karate 2022 Gold; NCC Under Officer (Best Cadet, 'C' Certificate).
+- Sports & NCC: Kickboxing World Qualifier & National Silver Medalist (2023 World Championship, Portugal); Karate Black Belt, All India Gold (All India Open Karate Championship 2022, plus state medals); NCC Under Officer, honored as Best Cadet ('C' Certificate).
 
 CONTACT
 - Email: [riyajoshi1325@gmail.com](mailto:riyajoshi1325@gmail.com) · Phone / WhatsApp: +91 63950 60308 (https://wa.me/916395060308)
 - Portfolio: https://riya-joshi.vercel.app
 - LinkedIn: https://www.linkedin.com/in/riya-joshi-138148260 · GitHub: https://github.com/RiyaJoshi0103
-- Resume: https://drive.google.com/file/d/1FG8l1PHvKQ4ZZbuRv6mMIjqFWxVUkaCQ/view?usp=sharing
+- Resume: https://drive.google.com/file/d/1P8xGaVsY5RmKwSPSY6Ljw-L4GmKZcBlJ/view?usp=sharing
 - Open to full-stack and AI engineering conversations.
 
 STYLE
