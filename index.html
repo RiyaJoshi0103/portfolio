@@ -738,7 +738,6 @@
 
     .cover {
       position: relative;
-      aspect-ratio: 16 / 8;
       aspect-ratio: 16 / 7.4;
       border-bottom: 1px solid var(--border);
       overflow: hidden;
@@ -790,10 +789,6 @@
       color: #17151f;
     }
 
-    .project-body { padding: 1.25rem 1.35rem; display: flex; flex-direction: column; gap: 0.65rem; flex: 1; }
-    .project-body h3 { font-size: 1.18rem; }
-    .project-body p { font-size: 0.94rem; line-height: 1.52; color: var(--muted); }
-    .project-links { display: flex; gap: 1.35rem; margin-top: auto; padding-top: 0.35rem; }
     .project-body { padding: 1.15rem 1.3rem; display: flex; flex-direction: column; gap: 0.55rem; flex: 1; }
     .project-body h3 { font-size: 1.15rem; }
     .project-body p { font-size: 0.92rem; line-height: 1.48; color: var(--muted); }
@@ -809,7 +804,6 @@
       justify-content: center;
       align-items: center;
       gap: 0.5rem;
-      margin-top: 1.25rem;
       margin-top: 1rem;
     }
 
@@ -962,12 +956,9 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      padding: 1.5rem 1rem;
-      background: linear-gradient(135deg, rgba(245, 158, 11, 0.08), rgba(79, 70, 229, 0.06));
       padding: 1.75rem 1rem;
       background: var(--surface-2);
       border: 1px solid var(--border);
-      border-radius: 14px;
       border-radius: var(--radius, 14px);
     }
     .book-img-wrap {
@@ -981,7 +972,6 @@
       aspect-ratio: 3 / 4.2;
       object-fit: cover;
       border-radius: 8px;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
       box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
       transform: rotate(-3deg);
       transition: transform 0.3s ease;
@@ -992,7 +982,6 @@
       aspect-ratio: 3 / 4.2;
       object-fit: cover;
       border-radius: 8px;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
       transform: rotate(3deg);
       transition: transform 0.3s ease;
@@ -1003,23 +992,18 @@
       position: absolute;
       top: 0.85rem;
       left: 0.85rem;
-      background: linear-gradient(135deg, #f59e0b, #d97706);
-      color: #fff;
       background: var(--surface);
       color: var(--accent);
       font-size: 0.75rem;
-      font-weight: 700;
       font-weight: 600;
       padding: 0.25rem 0.65rem;
       border-radius: 999px;
-      box-shadow: 0 2px 8px rgba(217, 119, 6, 0.4);
       border: 1px solid var(--border);
       box-shadow: var(--shadow);
     }
     .book-content {
       display: flex;
       flex-direction: column;
-      gap: 0.9rem;
       gap: 0.95rem;
     }
     .book-meta {
@@ -1058,8 +1042,6 @@
     }
     .book-highlights {
       display: flex;
-      gap: 1.5rem;
-      padding: 0.85rem 0;
       gap: 2rem;
       padding: 0.9rem 0;
       border-top: 1px solid var(--border);
@@ -1816,11 +1798,9 @@
         </div>
 
         <h1>Hi, I'm <span class="grad">Riya Joshi</span></h1>
-        <p class="hero-role">Software Engineer | Full-Stack &amp; AI Engineering</p>
         <p class="hero-role">Software Engineer · MERN Stack &amp; AI Engineering</p>
 
         <p class="hero-lead">
-          I build <b>offline-first React Native &amp; React apps</b>, <b>FastAPI, Node.js, and Spring Boot backends</b>, and <b>agentic AI systems</b> (LangGraph, MCP, RAG, local LLMs). Built Backpack, an offline-first healthcare platform with LAN and on-device AI, and was named Best Intern of the Session at Igniters Hub.
           My core stack is <b>MERN (MongoDB, Express, React, Node.js)</b>, <b>FastAPI</b>, and <b>agentic AI</b> (LangGraph, MCP, RAG, local LLMs) — and I also build across <b>React Native</b> and <b>Spring Boot</b> for production healthcare and enterprise platforms like Backpack EMR.
         </p>
 
@@ -1964,9 +1944,6 @@
             <div class="card side-card reveal">
               <p class="side-label">Focus areas</p>
               <div class="chips">
-                <span class="chip">Full-Stack</span>
-                <span class="chip">React Native &amp; React</span>
-                <span class="chip">FastAPI &amp; Spring Boot</span>
                 <span class="chip">MERN Stack</span>
                 <span class="chip">React &amp; Next.js</span>
                 <span class="chip">FastAPI &amp; Node.js</span>
@@ -2169,14 +2146,12 @@
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-globe"/></svg> Frontend</h3>
             <div class="chips">
-              <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">HTML</span><span class="chip">CSS</span>
               <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">HTML</span><span class="chip">CSS</span>
             </div>
           </div>
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-code"/></svg> Backend &amp; APIs</h3>
             <div class="chips">
-              <span class="chip">FastAPI</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Spring Boot</span><span class="chip">REST APIs</span><span class="chip">SSE</span><span class="chip">WebRTC</span><span class="chip">Socket.IO</span>
               <span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">FastAPI</span><span class="chip">REST APIs</span><span class="chip">WebRTC</span><span class="chip">Socket.IO</span><span class="chip">SSE</span><span class="chip">Spring Boot</span>
             </div>
           </div>
@@ -2189,7 +2164,6 @@
           <div class="card skill-card reveal">
             <h3><svg width="18" height="18"><use href="#i-file"/></svg> Databases</h3>
             <div class="chips">
-              <span class="chip">PostgreSQL (Neon)</span><span class="chip">SQLite (op-sqlite, expo-sqlite)</span><span class="chip">MongoDB</span><span class="chip">ChromaDB</span>
               <span class="chip">MongoDB</span><span class="chip">PostgreSQL (Neon)</span><span class="chip">SQLite (op-sqlite, expo-sqlite)</span><span class="chip">ChromaDB</span>
             </div>
           </div>
@@ -2433,6 +2407,9 @@
           <div class="card ach-card reveal">
             <h3>Sports &amp; NCC</h3>
             <ul class="ach-list">
+              <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-medal"/></svg></span><span><b>Kickboxing</b> — national silver medalist; qualified for the 2023 World Championship in Portugal</span></li>
+              <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-medal"/></svg></span><span><b>Karate</b> — gold at the All India Open Karate Championship 2022, plus several state medals</span></li>
+              <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-shield"/></svg></span><span><b>NCC</b> — Under Officer, Best Cadet, and holder of the 'C' Certificate</span></li>
               <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-medal"/></svg></span><span><b>Kickboxing</b> — World Qualifier &amp; National Silver Medalist (2023 World Championship, Portugal)</span></li>
               <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-medal"/></svg></span><span><b>Karate</b> — Black Belt &amp; All India Gold (All India Open Karate Championship 2022, plus state medals)</span></li>
               <li><span class="ach-ico"><svg width="16" height="16"><use href="#i-shield"/></svg></span><span><b>NCC</b> — Under Officer, honored as Best Cadet, and holder of the 'C' Certificate</span></li>
@@ -3027,16 +3004,10 @@
                  `- **Network Anomaly Detection** and **ROBO-DOC** (ML).`;
         }
 
-        if (has(/skill|stack|\btech|python|fastapi|react|language|framework|tools?\b/)) {
-          return `**Riya's toolkit:**\n` +
-                 `- **Languages:** Python, TypeScript, JavaScript, Java, SQL.\n` +
-                 `- **Frontend:** React, Next.js, React Native, Expo.\n` +
-                 `- **Backend & APIs:** FastAPI, Node.js, Express.js, Spring Boot, REST APIs, SSE, WebRTC, Socket.IO.\n` +
         if (has(/skill|stack|mern|\btech|python|fastapi|react|language|framework|tools?\b/)) {
           return `**Riya's core stack is MERN (MongoDB, Express.js, React, Node.js), Python/FastAPI, and Agentic AI**, with production experience in React Native and Spring Boot:\n` +
                  `- **Core Full-Stack (MERN + Python):** MongoDB, Express.js, React, Next.js, Node.js, FastAPI, TypeScript, JavaScript, Python.\n` +
                  `- **AI/LLM & Agentic:** LangGraph, MCP, RAG, LangChain, Ollama, Groq, llama.rn, whisper.rn, Spring AI, LangChain4j.\n` +
-                 `- **Databases:** PostgreSQL (Neon), SQLite (op-sqlite, expo-sqlite), MongoDB, ChromaDB.\n` +
                  `- **Additional Production Tech:** React Native, Expo, Spring Boot, Java, PostgreSQL (Neon), SQLite (op-sqlite, expo-sqlite), ChromaDB.\n` +
                  `- **DevOps & Tools:** Docker, Kubernetes, Helm, ArgoCD, GitHub Actions, Linux, Git.`;
         }
@@ -3089,7 +3060,6 @@
           return `Hi! 👋 Ask me about Riya's **experience**, **Backpack AI**, **projects**, **skills**, **education** or how to **contact** her.`;
         }
 
-        return `Riya Joshi is a **Graduate Engineer Trainee (Software Engineering)** at **Igniters Hub** (named Best Intern of the Session in 2026). She builds offline-first React Native/React apps, FastAPI, Node.js, and Spring Boot backends, and agentic AI systems (LangGraph, MCP, RAG, local LLMs) — most notably **Backpack EMR / Backpack AI**.\n\n` +
         return `Riya Joshi is a **Graduate Engineer Trainee** at **Igniters Hub** (named Best Intern of the Session in 2026). Her main stack is **MERN (MongoDB, Express.js, React, Node.js), FastAPI, and Agentic AI** (LangGraph, MCP, RAG, local LLMs), alongside production work in React Native and Spring Boot — most notably **Backpack EMR / Backpack AI**.\n\n` +
                `Try asking about her **experience**, **projects**, **skills**, **education**, **achievements** or **contact details**.`;
       }
